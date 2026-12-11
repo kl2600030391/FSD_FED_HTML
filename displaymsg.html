@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add number</title>
+</head>
+<body>
+    <h2>two numbers</h2>
+    <input type="number" id="num1" placeholder="Enter a num1">
+    <input type="number" id="num2" placeholder="Enter a num2">
+    <button onclick="addNumbers()">Add</button>
+    <button onclick="multiplyNumbers()">Multiply</button>
+    <button onclick="divisionNumbers()">Division</button>
+    <button onclick="subtractNumbers()">Subtraction</button>
+    <br>/br>
+    <h3 id="sum"></h3>
+    <script>
+        fuction addNumbers()
+        {
+        let a=Number(document.getElementById("num1").value);
+        let b=Number(document.getElementById("num2").value);
+        let sum=a+b;
+        document.getElementById("sum").innerHTML="Addition: "+sum;
+        }
+        function multiplyNumbers()
+        {
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let multiply=a*b;
+            document.getElementById("sum").innerHTML="Multiplication: "+multiply;
+        }
+        function divisionNumbers()
+        {
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let division=a/b;
+            document.getElementById("sum").innerHTML="Division: "+division;
+        }
+        function subtractNumbers()
+        {
+            let a=Number(document.getElementById("num1").value);
+            let b=Number(document.getElementById("num2").value);
+            let subtract=a-b;
+            document.getElementById("sum").innerHTML="Subtraction: "+subtract;
+        }
+    </script>
+     
+</body>
